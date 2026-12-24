@@ -1,6 +1,28 @@
 # Orion Localization Project
 Localization for the Game Orion
 
+## Current Progress
+### German
+- 🔨  colony.json - @jojo 
+- 🔨  common.json - @daRedLoCo 
+- ❌ data.json
+- ❌ dialogue.json
+- ❌ diplomacy.json
+- ❌ economy.json
+- ❌ empire.json
+- ❌ events.json
+- ❌ factions.json
+- ❌ fleet.json
+- ❌ guide.json
+- ❌ hud.json
+- ❌ menus.json
+- ❌ messages.json
+- ❌ names.json
+- ❌ operations.json
+- ❌ politics.json
+- ❌ state.json
+- ❌ techs.json
+
 ## How to work
 
 1. Open a file from `en` and the file with the same name from your language side by side. A plain text editor such as VS Code or Notepad++ works. Word does not: it changes the quotation marks.

@@ -4,7 +4,7 @@ Localization for the Game Orion
 ## Current Progress
 ### German
 - 🔨  colony.json - @jojo 
-- 🔨  common.json - @daRedLoCo 
+- ✅  common.json - @daRedLoCo 
 - ❌ data.json
 - ❌ dialogue.json
 - ❌ diplomacy.json

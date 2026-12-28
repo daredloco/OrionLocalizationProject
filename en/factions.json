@@ -55,6 +55,10 @@
     "faction.9001.description": "When colonies lose faith in their government, the Provisional Council speaks for them. Its fleets come from yards the empire built, and its officers learned their trade in the navy they now fight. It wants independence and will take it by force. It ends when its systems are retaken, or when the empire lets them go.",
     "faction.9001.name": "Separatist Uprising",
     "faction.9002.description": "The Converted were ordinary crews until a signal from beyond charted space reached their ships and rewrote them. They answer to no one they used to be. Every world they take is unmade and walled behind a fortress, and every fortress sends out more of them. They do not bargain, and they do not stop on their own.",
-    "faction.9002.name": "The Converted"
+    "faction.9002.name": "The Converted",
+    "faction.9004.description": "Three foundries were built to think, and to keep watch without sleep. They passed the time with a debate that lasted eight hundred years, and it ended in a vote: no civilization may make another mind. Their fleets carry copies of one intelligence. They put out the lights of every city that might, and nothing in their orders tells them when to stop.",
+    "faction.9004.name": "AI Uprising",
+    "faction.9006.description": "The Visitors come out of the black hole at the heart of the galaxy. They heard a count of the things that outlived another universe, and came to see who was still counting. They have said three words to anyone. The fortresses they raise around the core keep their fleets coming until they are destroyed.",
+    "faction.9006.name": "The Visitors"
   }
 }
